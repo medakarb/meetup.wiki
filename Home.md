@@ -4,4 +4,4 @@
 
 [15.1.17 第3回もくもく会](https://github.com/medakarb/meetup/wiki/15.1.17-%E7%AC%AC3%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
 
-[15.2.14 第4回もくもく会](https://github.com/medakarb/meetup/wiki/15.1.17-%E7%AC%AC3%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
+[15.2.14 第4回もくもく会](https://github.com/medakarb/meetup/wiki/15.2.14-%E7%AC%AC4%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
