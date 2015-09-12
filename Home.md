@@ -14,4 +14,4 @@
 
 [15.6.27 第8回もくもく会](https://github.com/medakarb/meetup/wiki/15.6.27-%E7%AC%AC8%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
 
-[15.9.19 第9回もくもく会](https://github.com/medakarb/meetup/wiki/15.09.19-%E7%AC%AC9%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
+[15.9.19 第9回もくもく会](https://github.com/medakarb/meetup/wiki/15.9.19-%E7%AC%AC9%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
