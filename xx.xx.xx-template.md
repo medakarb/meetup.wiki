@@ -29,7 +29,7 @@ screen
 
 ### [your name](your link) e.g. [@twitter](https://twitter.com/ or [@facebook](https://www.facebook.com/] etc..
 
-自己紹介ページ https://gist.github.com/yourgist
+自己紹介ページ http://rubyist.co/nnect/YOURNAME
 
 #### テーマ
 
