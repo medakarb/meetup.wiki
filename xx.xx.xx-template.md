@@ -1,15 +1,16 @@
 # 概要
 
-日程: xx.xx.xx Sat 17:00 - 20:00  
-場所: [thecommonplace](http://thecommonplace.the-place.jp/)  
-告知: [Doorkeeper](http://medakarb.doorkeeper.jp/events/xxxx)  
+日程: 15.xx.xx Sat 16:00 - 18:50  
+場所: [アステ市民プラザ ルーム2](http://www.city.kawanishi.hyogo.jp/shisetsu/14893/17971/index.html)  
+告知: [Doorkeeper](https://medakarb.doorkeeper.jp/events/xxxxx)  
 
 # スケジュール
 
-17:00 説明&自己紹介  
-17:15 もくもく  
-19:30 成果発表  
-20:00 終了  
+16:00 説明&自己紹介  
+16:15 もくもく  
+18:20 成果発表  
+18:45 片付け
+18:50 終了  
 
 # 座席
 
