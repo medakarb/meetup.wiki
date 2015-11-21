@@ -19,3 +19,5 @@
 [15.10.25 第10回もくもく会](https://github.com/medakarb/meetup/wiki/15.10.25-%E7%AC%AC10%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
 
 [15.11.21 第11回もくもく会](https://github.com/medakarb/meetup/wiki/15.11.21-%E7%AC%AC11%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
+
+[15.12.20 第12回もくもく会 （次回開催予定）](https://github.com/medakarb/meetup/wiki/15.12.20-%E7%AC%AC12%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A-%EF%BC%88%E6%AC%A1%E5%9B%9E%E9%96%8B%E5%82%AC%E4%BA%88%E5%AE%9A%EF%BC%89/_edit)
