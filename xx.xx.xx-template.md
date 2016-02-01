@@ -3,6 +3,7 @@
 日程: 16.xx.xx Sat 16:00 - 18:50  
 場所: [アステ市民プラザ ルーム2](http://www.city.kawanishi.hyogo.jp/shisetsu/14893/17971/index.html)  
 告知: [Doorkeeper](https://medakarb.doorkeeper.jp/events/xxxxx)  
+参加者：[Rubyist Connect](http://rubyist.co/nnect/events/xxxxx)  
 
 # スケジュール
 
