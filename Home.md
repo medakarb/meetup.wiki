@@ -1,4 +1,4 @@
-[16.02.21 第14回もくもく会(次回)](https://github.com/medakarb/meetup/wiki/16.02.21-%E7%AC%AC14%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
+[16.02.21 第14回もくもく会](https://github.com/medakarb/meetup/wiki/16.02.21-%E7%AC%AC14%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
 
 ## history
 
