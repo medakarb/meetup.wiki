@@ -1,8 +1,7 @@
-
+- [16.04.02 第15回もくもく会](https://github.com/medakarb/meetup/wiki/16.04.02-%E7%AC%AC15%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
 
 今後の予定  
-- [16.04.02 第15回もくもく会](https://github.com/medakarb/meetup/wiki/16.04.02-%E7%AC%AC15%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
-- 16.05.07 Sat. 17:00 -
+- [16.05.07 第16回もくもく会](https://github.com/medakarb/meetup/wiki/16.05.07-%E7%AC%AC16%E5%9B%9E%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A)
 
 ## history
 ### 2016
