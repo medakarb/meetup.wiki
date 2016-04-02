@@ -1,17 +1,17 @@
 # 概要
 
-日程: 16.xx.xx Sat 16:00 - 18:50  
-場所: [アステ市民プラザ ルーム2](http://www.city.kawanishi.hyogo.jp/shisetsu/14893/17971/index.html)  
+日程: 16.05.07 Sat 17:00 - 19:50  
+場所: [アステ市民プラザ ルーム3](http://www.city.kawanishi.hyogo.jp/shisetsu/14893/17971/index.html)  
 告知: [Doorkeeper](https://medakarb.doorkeeper.jp/events/xxxxx)  
 参加者：[Rubyist Connect](http://rubyist.co/nnect/events/xxxxx)  
 
 # スケジュール
 
-16:00 説明&自己紹介  
-16:15 もくもく  
-18:20 成果発表  
-18:45 片付け  
-18:50 終了  
+17:00 説明&自己紹介  
+17:15 もくもく  
+19:20 成果発表  
+19:45 片付け  
+20:50 終了  
 
 # 座席
 
